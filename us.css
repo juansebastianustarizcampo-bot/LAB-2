@@ -1,0 +1,33 @@
+header{
+    background-color: rgb(199, 154, 177);
+    padding: 20px;
+    text-align: center;
+    color: rgb(141, 128, 128);
+}
+
+nav a{
+    color: #dfd6e6;
+    text-decoration: wavy;
+    margin: 0 15px;
+}
+nav a:hover{
+    color: rgb(25, 23, 27);
+}
+
+.contenedor{
+    width: 98%;
+    margin: 20px auto;s
+    padding: 15px;
+    background-color: rgb(24, 216, 98);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgb(150, 103, 41);
+}.contenedor h2{
+    color: rgb(126, 201, 27);
+}
+footer{
+    background-color: lavenderblush;
+    color:rgb(52, 46, 77);
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
